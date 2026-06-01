@@ -1,0 +1,21 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  margin: 0; padding: 0;
+}
+
+footer { background: #343a40; color: #fff; }
+
+.btn-primary { background: #007bff; border: none; }
+.btn-primary:hover { background: #0056b3; }
+
+.product-card {
+    margin-bottom: 20px;
+}
+
+.card-img-top {
+    width: 100%; /* Assure que l'image occupe toute la largeur de la carte */
+    height: 400px; /* Hauteur fixe pour uniformiser les images */
+    object-fit: cover; /* Couvre entièrement la zone tout en maintenant les proportions */
+    object-position: center; /* Centre l'image horizontalement et verticalement */
+}
